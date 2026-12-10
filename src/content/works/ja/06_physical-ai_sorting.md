@@ -4,7 +4,7 @@ slug: imitation-learning-part-sorting
 period: "2026/05 – 2026/12"
 role: solo
 tech: ["SO-101", "LeRobot", "Huggingface", "Python"]
-order: 5
+order: 6
 ---
 
 ## なぜ作ったか
@@ -28,37 +28,3 @@ Coming Soon...
 ## 学んだこと
 
 Coming Soon...
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

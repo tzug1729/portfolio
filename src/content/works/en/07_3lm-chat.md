@@ -7,7 +7,7 @@ responsibility: "The entire application build"
 tech: ["Python", "LLM", "Ollama"]
 links:
   github: "https://github.com/tzug1729/3LM-Chat"
-order: 6
+order: 7
 ---
 
 ## Why I built it

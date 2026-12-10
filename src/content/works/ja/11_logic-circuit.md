@@ -7,7 +7,7 @@ tech: ["Docker", "Lua", "Luanti", "Mod", "Piskel"]
 links:
   github: "https://github.com/tzug1729/logic_circuit"
   article: "https://qiita.com/tzug1729/items/fb3bed59eb68acec1afa"
-order: 10
+order: 11
 ---
 
 ## なぜ作ったか

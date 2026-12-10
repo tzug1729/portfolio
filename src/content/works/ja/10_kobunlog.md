@@ -6,7 +6,7 @@ role: solo
 tech: ["TypeScript", "React","Supabase","Vercel","Jev"]
 links:
   github: "https://github.com/tzug1729/kobunlog"
-order: 9
+order: 10
 ---
 
 ## なぜ作ったか

@@ -1,4 +1,3 @@
-
 ---
 title: Yukai
 slug: yukai
@@ -8,7 +7,7 @@ responsibility: "Campus Coordination, PowerPoint Design, Exhibition Operations, 
 tech: ["Unity", "Blender", "TypeScript", "React", "Hono", "Cloudflare", "PowerPoint"]
 links:
   github: "https://github.com/OMUCT-24s-Icourse/2026-Kosen-Fes-Archive"
-order: 7
+order: 8
 ---
 
 ## Why I built it

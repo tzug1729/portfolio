@@ -7,7 +7,7 @@ responsibility: "学内交渉・パワポ職人・展示運営・校正"
 tech: ["Unity","Blender","TypeScript","React","Hono","Cloudflare","PowerPoint"]
 links:
   github: "https://github.com/OMUCT-24s-Icourse/2026-Kosen-Fes-Archive"
-order: 7
+order: 8
 ---
 
 ## なぜ作ったか

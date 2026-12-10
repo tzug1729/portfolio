@@ -7,7 +7,7 @@ responsibility: "アプリ制作の全て"
 tech: ["Python", "LLM", "Ollama"]
 links:
   github: "https://github.com/tzug1729/3LM-Chat"
-order: 6
+order: 7
 ---
 
 ## なぜ作ったか
