@@ -21,4 +21,6 @@ order: 3
 - 2025/08: Science Festa 2025 — Excellence Award
 - 2026/10：Programming Contest 2026 — Fighting Spirit Award
 - 2026/10：Deep Learning Contest 2027 — Qualifing
-- 2026/11：SAJ Ideathon 2026 — Finalist Selected
+- 2026/11：OMUCT×SAJ Ideathon AI Startup Challenge 2026 — Finalist Selected, Participation award
+
+
