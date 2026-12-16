@@ -14,6 +14,11 @@ order: 3
 - 2026/09: "Physical AI: Fundamentals", Matsuo-Iwasawa Laboratory, The University of Tokyo — completed
 - 2026/09: "Chair for Global Consumer Intelligence", Matsuo-Iwasawa Laboratory, The University of Tokyo — Advanced completed
 - 2026/10："Kosen AI Practical Bootcamp", Matsuo Institute, Inc.  — completed
+- 2026/11: "Physical AI: Advanced 1", Matsuo-Iwasawa Laboratory, The University of Tokyo — completed
+
 
 ## Awards
 - 2025/08: Science Festa 2025 — Excellence Award
+- 2026/10：Programming Contest 2026 — Fighting Spirit Award
+- 2026/10：Deep Learning Contest 2027 — Qualifing
+- 2026/11：SAJ Ideathon 2026 — Finalist Selected
