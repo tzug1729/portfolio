@@ -7,7 +7,7 @@ tech: ["TypeScript", "React", "Tailwind CSS", "Vitest", "React Testing Library"]
 links:
   github: "https://github.com/tzug1729/todo"
   demo: "https://tzug1729.github.io/todo/"
-order: 9
+order: 10
 ---
 
 ## なぜ作ったか
